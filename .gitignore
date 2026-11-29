@@ -1,0 +1,16 @@
+# Local secrets - never commit the real .env file
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local database / evaluation artifacts
+*.db
+eval_results.json
+
+# Streamlit local secrets
+.streamlit/secrets.toml
